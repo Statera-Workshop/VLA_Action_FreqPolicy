@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "va_freqpolicy_model.pth",
+      "run": "va_freqpolicy",
+      "sha256": "35617bb3f5d671feac3801c44404f398869f28a1cae83b5ea2421e1dbdf74bc9",
+      "mb": 117.0
+    }
+  ]
+}
