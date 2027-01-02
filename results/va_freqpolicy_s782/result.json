@@ -1,0 +1,32 @@
+{
+  "model": "va_freqpolicy_s782",
+  "group": "VLA",
+  "stage": "S-train",
+  "metric": "success_rate",
+  "value": 0.675000011920929,
+  "baseline": 0.16500000655651093,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.365
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 17:09:59",
+  "extra": {
+    "trained_params": 14618117,
+    "base": "SmolVLM-256M-Instruct (first 12 language layers, frozen) + flow-matching expert",
+    "light_reimplementation": true,
+    "seed": 782,
+    "bs": 32,
+    "demos": 6000,
+    "simple_reference": 0.16500000655651093,
+    "train_min": 15.0,
+    "peak_vram_gb": 2.23,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.6573674466604549,
+  "last10_loss": 0.0370130799807292,
+  "steps": 30872,
+  "gpu_h": 0.259,
+  "end": "2027-01-02 17:25:31"
+}
